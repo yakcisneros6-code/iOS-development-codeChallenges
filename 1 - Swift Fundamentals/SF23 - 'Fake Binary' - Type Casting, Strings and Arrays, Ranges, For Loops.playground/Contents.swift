@@ -1,4 +1,4 @@
-//  🏔️ MTECH Code Challenge SF13: "Fake Binary"
+//  🏔️ MTECH Code Challenge SF23: "Fake Binary"
 //  Concept: Identify how to use a string as a collection (array) and how to change a numeric Character to an Int
 
 //  Instructions:

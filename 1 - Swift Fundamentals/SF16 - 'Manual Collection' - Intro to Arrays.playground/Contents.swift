@@ -11,7 +11,7 @@
 
     //  The towing company has relaxed their rules and now, not every car in the parking gets towed immediately. Add two more functions, giveTicket(parkingSpace: Int) and collectFee(parkingSpace: Int).
         //  `giveTicket()` should add "- TICKETED" to the string for that parking space.
-        //  `collectFee()` should charge the car's owner $1 for each character in the string for their parking space. Add to
+        //  `collectFee()` should charge the car's owner $1 for each character in the string for their parking space. Add the total to the cashCollected property.
 
 //  Notes:
     //  The goal here is to try to handle a large set of data manually, without using a collection like Array or Dictionary. Obviously, those would be better solutions to this problem, but avoid them nonetheless.

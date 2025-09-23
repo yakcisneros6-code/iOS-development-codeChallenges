@@ -1,5 +1,5 @@
 //  🏔️ MTECH Code Challenge SF24: "Subset of an Array"
-//  Concept: Practice accessing a set of data in an array that is not the entire array; practice using index subscripting
+//  Concept: Move between mathematical and linguistic concerns using formulaic Swift code
 
 //  Instructions:
     //  Create a function that takes an integer representing a year as input, and outputs the century it is in.

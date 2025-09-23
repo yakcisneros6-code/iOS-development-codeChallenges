@@ -10,11 +10,12 @@
 
 // Examples:
     //  Input: 39.99, Output: "$39.99"
-    //  Input: 3, Output: $3.00
-    //  Input: 3.1, Output $3.10
+    //  Input: 3, Output: "$3.00"
+    //  Input: 3.1, Output: "$3.10"
 
 //  ⌺ Black Diamond Challenge:
     //  Create another function. Use a different method to convert the float to a currency than you did in the first.
     //  Look up the current conversion rate for USD -> JPY (yen). Create another function that will first convert the input to yen before outputting the formatted amount, prefixed with "¥" (the symbol for yen).
 
 import Foundation
+
